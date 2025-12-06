@@ -1,0 +1,336 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.mainHeader{
+    display: flex;
+    background: #FFD4D0;
+    gap: 10%;
+    padding: 30px;
+    justify-content: space-between;
+   
+   
+}
+.mainHeaderoptions a{
+    /* background: red; */
+    margin-left: 20px;
+    padding: 20px;
+    font-size: 18px;
+    text-decoration: none;
+    color: black;
+   
+}
+.mainHeader button{
+    background: black;
+    color: white;
+    padding: 15px;
+}
+section{
+    background: #FFD4D0;
+    display: flex;
+}
+.leftsection{
+    padding: 80px;
+
+}
+.uxdesigner{
+    padding: 10px; 
+    /* background: #564dd7; */
+    width: fit-content;
+}
+.heading{
+   
+    /* background: #109a7a; */
+     width: fit-content;
+     font-size: 40px ;
+}
+.heading h1:last-child{
+    color: red;
+}
+.leftsection p{
+   
+    width: 80%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+.Twobuttons{
+    justify-content: space-between;
+
+}
+.Twobuttons button{
+/* background: #d41c84; */
+padding: 10px;
+width: 20%;
+}
+.onebutton{
+background: #000;
+color: white;
+}
+.girlimage{
+    /* height: 500px; */
+    width: 500px;
+    object-fit: contain;
+
+}
+.girlimage img{
+    width: 100%;
+    /* background: red; */
+    margin-top:80px ;
+    margin-right: 100px;
+
+    
+}
+
+.about h1{
+margin :0 auto;
+/* background: #c81010; */
+color: white;
+width: fit-content;
+padding: 20px;
+}
+.about>div>p{
+    /* background: yellow; */
+    color: white;
+    width: fit-content;
+    width: 50%;
+    margin: 0 auto;
+    padding: 20px;
+    font-size: 18px;
+}
+.aboutOptions{
+    display: flex;
+    justify-content: center;
+    
+}
+.aboutOptions div{
+    /* background: #18b316; */
+    margin: 30px;
+    place-items: center;
+
+}
+.number{
+    font-size: 50px;
+    color: #FFD4D0; 
+
+}
+.oneoption{
+    color: white;
+}
+.about{
+   background: #1F1F1F;
+   padding: 30px;
+}
+/* Services */
+.services{
+  
+    display: flex;
+    justify-content: center;
+}
+.services div{
+    margin: 20px;
+    
+}
+.ServicesSection h1{
+   
+    margin :0 auto;
+
+width: fit-content;
+padding: 20px;
+
+}
+.ServicesSection{
+    padding: 50px;
+}
+.ServicesSection>div>p{
+      width: fit-content;
+      width: 50%;
+      margin: 0 auto;
+      padding: 20px;
+      font-size: 18px;
+}
+.services i{
+   
+    color: red;
+    font-size: 40px;
+    padding-bottom: 20px;
+}
+/* portfolio */
+.portfolio img{
+height: 200px;
+width: 350px;
+object-fit: cover;
+
+}
+.firstport{
+    margin :0 auto;
+    width: fit-content;
+    padding: 20px;
+}
+.para{
+    width: fit-content;
+    width: 50%;
+    margin: 0 auto;
+    padding: 20px;
+    font-size: 18px;
+}
+.portfolio{
+        padding: 30px;
+        background-image: url('./bgpink.png');
+        background-size: cover;
+        background-position: center;
+       
+}
+.first_row_img{
+    
+    display: flex;
+    
+}
+.second_row_img{
+   
+    display: flex;
+}
+
+.portimage{
+    margin-left: 30px;
+    margin-bottom:40px ;
+}
+.portimage p i{
+    margin-left: 150px;
+   color: red;
+}
+/* teste */
+.johndis{
+    display: flex;
+    margin-top: 20px;
+   
+}
+.johnpic img{
+    height: 60px;
+    width: 60px;
+    object-fit: cover;
+    
+}
+
+.john{
+    display: flex;
+}
+.teste{
+    justify-content: center;
+    place-items: center;
+    background: #FFD4D0;
+}
+.teste h1{
+    margin :0 auto;
+    width: fit-content;
+    padding: 20px;
+}
+.teste>p{
+    width: fit-content;
+    width: 50%;
+    margin: 0 auto;
+    padding: 20px;
+    font-size: 18px;
+}
+/* get in touch */
+.icons{
+    display: flex;
+   
+}
+.get_touch_left{
+    /* padding: 70px; */
+}
+.get_touch {
+    display: flex;
+    justify-content: space-between;
+    background: #fddede; /* light pink */
+    padding: 60px 80px;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .get_touch_left {
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .get_touch_left h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #111;
+  }
+  
+  .get_touch_left p {
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+  
+  .icons {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 10px;
+  }
+  
+  .icons i {
+    font-size: 18px;
+    color: #111;
+    min-width: 25px;
+  }
+  
+  .get_touch_right {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .get_touch_right input {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  .get_touch_right input::placeholder {
+    color: #888;
+  }
+  
+  .get_touch_right input:last-child {
+    height: 100px;
+  }
+  
+  /* Button styling */
+  .get_touch_right button {
+    margin-top: 10px;
+    padding: 12px;
+    background: #111;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+  }
+  .SkillsContainer {
+    background-color: #f5f5f5;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.SkillsContainer h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #222;
+}
+
+.SkillsContainer p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.6;
+}
+  
